@@ -1,0 +1,15 @@
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\bin\Debug\net10.0\UrlShortener.Application.deps.json
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\bin\Debug\net10.0\UrlShortener.Application.dll
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\bin\Debug\net10.0\UrlShortener.Application.pdb
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\bin\Debug\net10.0\UrlShortener.Domain.dll
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\bin\Debug\net10.0\UrlShortener.Domain.pdb
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\obj\Debug\net10.0\UrlShortener.Application.csproj.AssemblyReference.cache
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\obj\Debug\net10.0\UrlShortener.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\obj\Debug\net10.0\UrlShortener.Application.AssemblyInfoInputs.cache
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\obj\Debug\net10.0\UrlShortener.Application.AssemblyInfo.cs
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\obj\Debug\net10.0\UrlShortener.Application.csproj.CoreCompileInputs.cache
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\obj\Debug\net10.0\UrlShort.95A5A48A.Up2Date
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\obj\Debug\net10.0\UrlShortener.Application.dll
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\obj\Debug\net10.0\refint\UrlShortener.Application.dll
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\obj\Debug\net10.0\UrlShortener.Application.pdb
+C:\Users\DELL\RiderProjects\UrlShortener\UrlShortener.Application\obj\Debug\net10.0\ref\UrlShortener.Application.dll
