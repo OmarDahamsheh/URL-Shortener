@@ -29,7 +29,6 @@
     <ItemGroup>
       <Folder Include="BackgroundWorkers\" />
       <Folder Include="Caching\" />
-      <Folder Include="Persistence\Configurations\" />
     </ItemGroup>
 
     <ItemGroup>
