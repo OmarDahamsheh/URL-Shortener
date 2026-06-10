@@ -7,4 +7,4 @@ public class User
     public string PasswordHash { get; set; } = string.Empty;
     public DateTime CreatedAt { get; set; }
     public ICollection<ShortenedUrl> ShortenedUrls { get; set; } = new List<ShortenedUrl>();
-}
+} 

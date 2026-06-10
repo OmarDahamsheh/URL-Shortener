@@ -10,4 +10,4 @@ public class ApiKey
     public DateTime? LastUsedAt { get; set; }
     public bool IsActive { get; set; } = true;
     public User User { get; set; } = null!;
-}
+} 

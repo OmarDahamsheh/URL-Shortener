@@ -12,7 +12,7 @@ public class ClickEventConfiguration : IEntityTypeConfiguration<ClickEvent>
 
         // these two indexes are critical for analytics query performance
         builder.HasIndex(x => x.ShortenedUrlId);
-        builder.HasIndex(x => x.ClickedAt);
+        builder.HasIndex(x => x.ClickedAt); 
 
         builder.HasOne(x => x.ShortenedUrl)
             .WithMany()

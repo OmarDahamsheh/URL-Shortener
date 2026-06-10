@@ -2,7 +2,7 @@
 
 public class ClickEvent
 {
-    public Guid Id { get; set; }
+    public Guid Id { get; set; } 
     public Guid ShortenedUrlId { get; set; }
     public DateTime ClickedAt { get; set; }
     public string? Country { get; set; }

@@ -21,4 +21,4 @@ public class ApiKeyConfiguration: IEntityTypeConfiguration<ApiKey>
             .WithMany()
             .HasForeignKey(x => x.UserId);
     }
-}
+} 

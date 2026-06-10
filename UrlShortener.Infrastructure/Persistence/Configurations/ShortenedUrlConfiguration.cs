@@ -5,7 +5,7 @@ using UrlShortener.Domain.Entities;
 namespace UrlShortener.Infrastructure.Persistence.Configurations;
 
 public class ShortenedUrlConfiguration : IEntityTypeConfiguration <ShortenedUrl>
-{
+{ 
     public void Configure(EntityTypeBuilder<ShortenedUrl> builder)
     {
         builder.HasKey(x=> x.Id);

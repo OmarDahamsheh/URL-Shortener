@@ -13,7 +13,7 @@ public class UserConfiguration: IEntityTypeConfiguration<User>
         // unique index — no two users can share the same email
         builder.Property(x => x.Email).IsRequired().HasMaxLength(255);
         
-        builder.HasIndex(x => x.Email).IsUnique();
+        builder.HasIndex(x => x.Email).IsUnique(); 
         
         builder.Property(x => x.PasswordHash).IsRequired();
         
