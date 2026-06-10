@@ -18,8 +18,14 @@ builder.Services.AddOpenApi();
 
 var app = builder.Build();
 
-
-app.UseHttpsRedirection();
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwaggerUI(options =>
+    {
+        options.SwaggerEndpoint("/openapi/v1.json", "v1");
+    });
+}
+// app.UseHttpsRedirection();
 app.MapControllers();
 app.MapOpenApi();
 app.Run();
